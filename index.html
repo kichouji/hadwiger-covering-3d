@@ -114,6 +114,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
 @media (max-width: 900px) { .about { grid-template-columns: minmax(0, 1fr); } }
 .about h3 { font-family: var(--font-display); font-size: 16px; margin: 0 0 4px; }
 .about p { margin: 0; color: var(--muted); max-width: 60ch; }
+.about a { color: var(--accent); }
 .about table { border-collapse: collapse; font-size: 14px; width: 100%; }
 .about th, .about td { text-align: left; padding: 4px 8px 4px 0; border-bottom: 1px solid var(--line); }
 .about th { font-weight: 500; color: var(--muted); font-size: 12px; }
@@ -185,7 +186,7 @@ input[type="range"] { width: 100%; accent-color: var(--accent); margin: 0; }
     </div>
     <div>
       <h3>3次元での現状</h3>
-      <p>一般の凸体についてはまだ解決していません。中心対称な凸体では Lassak（1984）が 8 個で覆えることを示し、一般の凸体に対する上界は Prymak（2023）による 14 個です。この3例はいずれも予想を満たしています。</p>
+      <p>2026年11月、すべての凸体が 8 個で覆えることを証明したとするプレプリントが公開されました（Aiger・Har-Peled・Žužić, <a href="https://arxiv.org/abs/2611.32334">arXiv:2611.32334</a>）。証明は Lean 4 で形式検証されていると述べられていますが、査読前です。それ以前は、中心対称な凸体で 8 個（Lassak, 1984）、一般の凸体で 14 個（Prymak, 2023）が知られていた最良の結果でした。この3例はいずれも予想を満たしています。</p>
     </div>
     <div>
       <h3>3例のまとめ</h3>

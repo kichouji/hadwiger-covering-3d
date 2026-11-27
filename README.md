@@ -47,4 +47,5 @@ GitHub Pages で https://kichouji.github.io/hadwiger-covering-3d/ に公開し�
 
 ## 参考
 
-- 3次元では、一般の凸体について予想はまだ解決していません。中心対称な凸体では Lassak（1984）が 8 個で覆えることを示しています。一般の凸体に対する上界は Prymak（2023）による 14 個です。
+- 2026年11月、3次元のすべての凸体が 8 個の縮小相似形で覆えることを証明したとするプレプリントが公開されました（D. Aiger, S. Har-Peled, G. Žužić, [*Hadwiger's Covering Conjecture in Three Dimensions*, arXiv:2611.32334](https://arxiv.org/abs/2611.32334)）。証明は Lean 4 で形式検証されていると述べられていますが、査読前です（2026年11月時点）。
+- それ以前の結果：中心対称な凸体では Lassak（1984）が 8 個で覆えることを示していました。一般の凸体に対する上界は Prymak（2023）による 14 個でした（[arXiv:2112.10698](https://arxiv.org/abs/2112.10698)）。
