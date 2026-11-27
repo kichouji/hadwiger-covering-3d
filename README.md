@@ -2,6 +2,8 @@
 
 Hadwiger の被覆予想（Hadwiger's Covering Conjecture）を3次元で可視化するツールです。球・正四面体・立方体を、自分を縮小した相似形で覆う様子を、ブラウザ上で回しながら確かめられます。
 
+**デモ：** https://kichouji.github.io/hadwiger-covering-3d/
+
 ## 予想の内容
 
 n 次元の凸体 K は、K を縮小した相似形 λK + t（0 < λ < 1）を 2ⁿ 個使えば必ず覆える、という予想です。2ⁿ 個がちょうど必要になるのは、平行多面体（立方体をアフィン変換したもの）だけだと予想されています。3次元では「どの凸体も 8 = 2³ 個で覆える」という主張になります。
@@ -35,7 +37,7 @@ n 次元の凸体 K は、K を縮小した相似形 λK + t（0 < λ < 1）を 
 
 three.js（r128）を CDN（cdnjs）から読み込むため、表示にはインターネット接続が必要です。
 
-GitHub Pages で公開する場合は、リポジトリの Settings → Pages でブランチを指定し、`https://<ユーザー名>.github.io/hadwiger-covering-3d/` にアクセスしてください。
+GitHub Pages で https://kichouji.github.io/hadwiger-covering-3d/ に公開しています（Settings → Pages で `main` ブランチのルートを公開元に指定）。
 
 ## 技術構成
 
